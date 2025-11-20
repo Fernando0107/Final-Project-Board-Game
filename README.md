@@ -1,8 +1,8 @@
-# Final Project: Board Game
+# Final Project: Chess
 
 ## Overview
 
-Build a **local game server + two CLI clients** for playing **Checkers** over HTTP on the same machine/network. The **Flask API** is the game’s source of truth; the **two command-line programs** (using **`requests`**) connect to it so two humans can play each other in real time.
+Build a **local game server + two CLI clients** for playing **Chess** over HTTP on the same machine/network. The **Flask API** is the game’s source of truth; the **two command-line programs** (using **`requests`**) connect to it so two humans can play each other in real time.
 
 > **Deliverables:** a runnable Flask API, a runnable CLI client, and a short README.  
 > **Extra Credit (+20 pts):** implement **Chess**.
@@ -138,7 +138,7 @@ A `README.md` must be included and should cover:
 
 ```
 ========================================
-           BOARD GAME — CHECKERS
+           BOARD GAME — Chess
 ========================================
 Player name: jose
 Server URL (default http://127.0.0.1:5000): 
